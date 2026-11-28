@@ -1,5 +1,8 @@
 # Physics-Informed Learning for Functionally Graded Plates
 
+**Author:** Aditya Kumar Singh (22MT30005), B.Tech + M.Tech (Dual Degree), Metallurgical and Materials Engineering, IIT Kharagpur  
+**Supervisor:** Dr. T. K. Bandyopadhyay
+
 MTP project, IIT Kharagpur. Accurate bending and vibration prediction and lightweight design of functionally graded
 Al/Al₂O₃ plates from **ten** high-fidelity solutions.
 
